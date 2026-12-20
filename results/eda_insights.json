@@ -1,0 +1,31 @@
+{
+  "yoy_growth_pct": 55.284852777482385,
+  "registered_share_pct": 80.5550060308044,
+  "count_skew": 1.281586074157416,
+  "count_mean": 174.14529323654799,
+  "count_median": 130.0,
+  "peak_hours_workday": [
+    17,
+    18
+  ],
+  "peak_workday_mean": 478.54,
+  "best_season": "Summer (Apr-Jun)",
+  "season_mean": {
+    "Spring (Jan-Mar)": 116.3,
+    "Winter (Oct-Dec)": 154.8,
+    "Fall (Jul-Sep)": 210.8,
+    "Summer (Apr-Jun)": 215.3
+  },
+  "weather_mean": {
+    "1": 187.9,
+    "2": 160.3,
+    "3": 102.6,
+    "4": 164.0
+  },
+  "rain_drop_pct": 45.38551241235265,
+  "corr_temp_count": 0.4310422138829975,
+  "corr_temp_atemp": 0.9924337492514871,
+  "corr_humidity_count": -0.32578122990008584,
+  "casual_peak_hour": 17,
+  "registered_peak_hour": 17
+}

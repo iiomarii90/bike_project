@@ -1,0 +1,25 @@
+{
+  "rows_raw": 10886,
+  "cols_raw": 12,
+  "explicit_missing_cells": 0,
+  "duplicated_rows": 0,
+  "duplicated_timestamps": 0,
+  "windspeed_zero": 1313,
+  "windspeed_min_nonzero": 6.0032,
+  "humidity_zero": 22,
+  "humidity_zero_dates": [
+    "2011-03-10"
+  ],
+  "weather_4_rows": 1,
+  "leak_check_max_abs_diff": 0.0,
+  "hours_in_span": 17256,
+  "hours_present": 10886,
+  "max_day_of_month": 19,
+  "season_vs_month_mismatch": 0,
+  "workingday_inconsistent": 0,
+  "high_demand_threshold": 259.0,
+  "dev_rows": 8679,
+  "test_rows": 2207,
+  "dev_positive_rate": 0.25072012904712526,
+  "test_positive_rate": 0.4331671952877209
+}

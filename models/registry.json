@@ -1,0 +1,37 @@
+{
+  "regression": {
+    "selected": "XGBoost",
+    "criterion": "lowest 5-fold CV RMSE (tuned candidates, identical folds)",
+    "candidates": {
+      "LinearRegression": 81.64,
+      "DecisionTree": 56.002,
+      "AdaBoost": 47.731,
+      "RandomForest": 44.251,
+      "XGBoost": 41.101
+    }
+  },
+  "classification": {
+    "selected": "XGBoost",
+    "criterion": "highest 5-fold CV F1 (tuned candidates, identical stratified-group folds)",
+    "candidates": {
+      "LogisticRegression": 0.825,
+      "DecisionTree": 0.855,
+      "AdaBoost": 0.873,
+      "RandomForest": 0.892,
+      "XGBoost": 0.904
+    },
+    "default_threshold": 0.5,
+    "model_thresholds_dev": {
+      "LogisticRegression": 0.63,
+      "DecisionTree": 0.6699999999999999,
+      "AdaBoost": 0.4799999999999999,
+      "RandomForest": 0.5499999999999999,
+      "XGBoost": 0.48999999999999994
+    }
+  },
+  "clustering": {
+    "selected": "KMeans",
+    "file": "cluster_KMeans.joblib"
+  },
+  "high_demand_threshold_count": 259.0
+}

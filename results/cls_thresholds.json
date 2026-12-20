@@ -1,0 +1,10 @@
+{
+  "high_demand_threshold_count": 259.0,
+  "model_thresholds_dev": {
+    "LogisticRegression": 0.63,
+    "DecisionTree": 0.6699999999999999,
+    "AdaBoost": 0.4799999999999999,
+    "RandomForest": 0.5499999999999999,
+    "XGBoost": 0.48999999999999994
+  }
+}

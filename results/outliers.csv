@@ -1,0 +1,6 @@
+column,IQR outliers,IQR %,|Z|>3,lower fence,upper fence
+count,239,2.75,122,-293.5,590.5
+temp,0,0.0,0,-4.51,44.69
+atemp,0,0.0,0,-6.81,53.78
+humidity,0,0.0,22,-0.5,123.5
+windspeed,61,0.7,61,-11.0,37.0
